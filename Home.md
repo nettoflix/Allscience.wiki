@@ -10,7 +10,11 @@ que mostram sua lista de assuntos, fórmulas ou ferramentas ao ser clicado.
 Essa é uma ferramenta para calcular as funções trigonométricas (cosseno, seno, tangente) para um dado ângulo  
 ![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/74129474/115162170-62db7000-a078-11eb-8151-ecd7362ef413.gif)  
 Esse é o calculador do Maior Divisor Comum entre 2 números, que pode ser útil para simplificar uma fração  
-![4](https://user-images.githubusercontent.com/74129474/115162744-8eac2500-a07b-11eb-9d5b-8fb876d9714a.png)
+![4](https://user-images.githubusercontent.com/74129474/115162744-8eac2500-a07b-11eb-9d5b-8fb876d9714a.png)  
+O MDC de dois números inteiros é o maior número inteiro que divide ambos sem deixar resto. 
+O método usado para encontrar o MDC é o algoritmo de Euclides, baseado no princípio de que o MDC não muda se o menor número for subtraído ao maior.  
+Pode ser representado graficamente pelo preenchimento de um Retângulo por quadrados.  
+![5](https://user-images.githubusercontent.com/74129474/115163195-1f840000-a07e-11eb-88ae-e47cc32b0094.png)
  
  
 
