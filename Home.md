@@ -15,7 +15,11 @@ Esse é o calculador do Maior Divisor Comum entre 2 números, que pode ser útil
 O MDC de dois números inteiros é o maior número inteiro que divide ambos sem deixar resto. 
 O método usado para encontrar o MDC é o algoritmo de Euclides, baseado no princípio de que o MDC não muda se o menor número for subtraído ao maior.  
 Pode ser representado graficamente pelo preenchimento de um Retângulo por quadrados.  
-![5](https://user-images.githubusercontent.com/74129474/115163195-1f840000-a07e-11eb-88ae-e47cc32b0094.png)
- 
+![5](https://user-images.githubusercontent.com/74129474/115163195-1f840000-a07e-11eb-88ae-e47cc32b0094.png)  
+## Algebra Linear --> Operações de Matrizes  
+Para qualquer um que já teve aula de matrizes em matemática no ensino médio, sabe o quão chato pode ser lidar com tantos números ao mesmo tempo fazer tantos cálculos repetitivos.  
+![6](https://user-images.githubusercontent.com/74129474/115165742-c0c28480-a085-11eb-93ee-85320db2874f.png)  
+![7](https://user-images.githubusercontent.com/74129474/115165743-c4eea200-a085-11eb-9b71-00e27e32a708.png)  
+![8](https://user-images.githubusercontent.com/74129474/115165750-cae48300-a085-11eb-8ab3-e6ff7d3a85c9.png)  
  
 
