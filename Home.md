@@ -9,7 +9,7 @@ que mostram sua lista de assuntos, fórmulas ou ferramentas ao ser clicado.
 ## Trigonometria-> cos/sen/tan  
 Essa é uma ferramenta para calcular as funções trigonométricas (cosseno, seno, tangente) para um dado ângulo  
 ![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/74129474/115162170-62db7000-a078-11eb-8151-ecd7362ef413.gif)  
-## MDC
+## FÓRMULAS--> MDC
 Esse é o calculador do Maior Divisor Comum entre 2 números, que pode ser útil para simplificar uma fração  
 ![4](https://user-images.githubusercontent.com/74129474/115162744-8eac2500-a07b-11eb-9d5b-8fb876d9714a.png)  
 O MDC de dois números inteiros é o maior número inteiro que divide ambos sem deixar resto. 
